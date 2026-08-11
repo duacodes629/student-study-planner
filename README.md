@@ -1,49 +1,34 @@
-# Student study and Internship Planner
+# Student Study and Internship Planner 📚
 
-##About the project
+This is my first Python project, created to practice programming concepts and build a foundation for my software engineering journey. The program helps a student organize their course details, log multiple study tasks, and track internship preparation goals.
 
-This is my first Python project.
+## 🛠️ Features & Python Concepts Used
+* **Variables & Data Types:** Storing user preferences dynamically.
+* **Conditional Logic:** Using `if`, `elif`, and `else` statements to route user selections.
+* **Loops & Control Flow:** Using `while` loops to count and log a custom number of tasks.
 
-I created this project to practise the Python programming concepts I have learned.
+## 🧠 Recent Algorithmic Improvements
+I recently upgraded this application to implement deeper Computer Science logic:
+* **Robust Input Validation:** Added `try` and `except` validation blocks. The program now handles improper user inputs (such as text errors when numbers are expected) gracefully without crashing.
+* **Safe Loop Counter Paths:** Fixed the loop logic increments to ensure stable execution.
 
-The program helps a student create a simple study and internship preparation plan.
-
-##Features
-
-- Asks the user for their name
-- Allows the user to select a university course
-- Allows the user to add study tasks
-- Allows the user to choose an internship preparation goal
-- Displays the student's final plan
-
-##Python concepts used
-
-- Variables
-- Input and output
-- Data types
-- Type casting
-- If, elif and else statements
-- While loops
-- Iteration
-- Comments
-- Indentation
-
-##How to run
-
+## 🚀 How to run
 1. Make sure Python is installed.
 2. Open the project folder in VS Code.
 3. Open the terminal.
 4. Run:
+   ```bash
+   python3 main.py
+   ```
 
-python3 main.py
-
-## Future Improvements
-
+## 🔮 Future Improvements
 I plan to improve this project by adding:
+* Task priorities
+* Deadlines
+* Task completion tracking
+* Saving tasks to a file
+* More internship preparation features
+* A graphical user interface (GUI) or web interface
 
-- Task priorities
-- Deadlines
-- Task completion tracking
-- Saving tasks to a file
-- More internship preparation features
-- A graphical user interface
+---
+*Developed as part of my Computer Science learning journey.*
